@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-11-27T07:32:18+05:30",
+ "updated_at": "2026-11-30T07:32:42+05:30",
  "reports": [
+  {
+   "date": "2026-11-30",
+   "label": "Monday, 30 November 2026",
+   "headline": "Nifty −1.07% to 25,607.20 Friday as IT fell; FII +₹1,634 cr, DII −₹556 cr; Wall Street rose Friday; Q2 GDP data due today",
+   "points": [
+    "Fri 27 Nov: Nifty −1.07% to 25,607.20, Sensex −1.17%, Bank Nifty −0.78%; only 10 of 50 Nifty stocks rose.",
+    "FII +₹1,634.33 cr, DII −₹556.42 cr in cash on 27 Nov (provisional).",
+    "GIFT Nifty 25,884 at 06:48 IST, about 277 points above Nifty's close (Upstox). US Friday: S&P 500 +1.60%, Nasdaq +2.31%.",
+    "OPEC+ kept existing targets for Q1 2027 and put off 2027 quotas, as reported by Reuters. Brent (Jan) settled $95.44 Friday.",
+    "Today: Q2 FY27 GDP data (MoSPI), Tata Sons board meeting, Tech Mahindra bonus ex-date."
+   ],
+   "pdf": "reports/2026/11/FinCafe_PreMarket_Report_2026-11-30.pdf",
+   "cover": "reports/2026/11/FinCafe_PreMarket_Report_2026-11-30_cover.jpg",
+   "pages": 18,
+   "size_kb": 869,
+   "data_as_of": "NSE feed 30-Nov-2026 07:22:11 IST",
+   "published_at": "2026-11-30T07:32:42+05:30"
+  },
   {
    "date": "2026-11-27",
    "label": "Friday, 27 November 2026",
