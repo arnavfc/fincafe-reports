@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-01T07:31:43+05:30",
+ "updated_at": "2026-12-02T07:33:07+05:30",
  "reports": [
+  {
+   "date": "2026-12-02",
+   "label": "Wednesday, 2 December 2026",
+   "headline": "Nifty −0.98% to 25,893.25 Tuesday as autos fell; FII +₹604 cr; Brent +4.8% to $94.79; RBI policy meeting starts today",
+   "points": [
+    "Tue 1 Dec: Nifty −0.98% to 25,893.25, Sensex −0.63% to 84,483.08, Bank Nifty −0.96%; Nifty Auto −1.96% led the fall while Smallcap 100 rose 0.79%.",
+    "FII +₹604.06 cr, DII −₹119.36 cr in cash on 1 Dec (provisional).",
+    "Crude jumped on Tuesday: Brent +4.81% to $94.79, WTI +4.87% to $86.41 (Reuters). Rupee settled unchanged at 92.40 per dollar (provisional).",
+    "US Tuesday: Dow +0.22%, S&P 500 +0.81%, Nasdaq +1.31%. Early Wednesday: Nikkei +1.84%, Kospi +2.64%.",
+    "Today: RBI MPC meeting begins (decision Fri 4 Dec). November gross GST ₹2.16 lakh cr (+27.2%); manufacturing PMI 55.7."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-02.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-02_cover.jpg",
+   "pages": 18,
+   "size_kb": 853,
+   "data_as_of": "NSE feed 02-Dec-2026 07:23:00 IST",
+   "published_at": "2026-12-02T07:33:07+05:30"
+  },
   {
    "date": "2026-12-01",
    "label": "Tuesday, 1 December 2026",
