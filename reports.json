@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-02T07:33:07+05:30",
+ "updated_at": "2026-12-03T07:32:49+05:30",
  "reports": [
+  {
+   "date": "2026-12-03",
+   "label": "Thursday, 3 December 2026",
+   "headline": "Nifty −0.86% to 25,670 Wednesday as IT fell 2.24%; FII +₹1,288 cr, DII +₹2,268 cr; Brent $95.33; RBI decision Friday",
+   "points": [
+    "Wed 2 Dec: Nifty −0.86% to 25,670.00, Sensex −1.01%, Bank Nifty −0.60%; Nifty IT −2.24% led the fall.",
+    "FII +₹1,288.40 cr, DII +₹2,268.03 cr in cash on 2 Dec (provisional).",
+    "Brent +0.57% to $95.33, WTI +0.67% to $86.99. Rupee 92.95 per dollar, 53 paise weaker (PTI).",
+    "US Wednesday: Dow +0.63%, S&P 500 −0.04%, Nasdaq −0.45%. Early Thursday: Nikkei +0.47%, Kospi +0.81%.",
+    "Today: RBI MPC meeting continues (decision Fri 4 Dec); Services PMI due; Encube Ethicals IPO opens."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-03.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-03_cover.jpg",
+   "pages": 18,
+   "size_kb": 873,
+   "data_as_of": "NSE feed 03-Dec-2026 07:22:35 IST",
+   "published_at": "2026-12-03T07:32:49+05:30"
+  },
   {
    "date": "2026-12-02",
    "label": "Wednesday, 2 December 2026",
