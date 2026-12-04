@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-03T07:32:49+05:30",
+ "updated_at": "2026-12-04T07:33:48+05:30",
  "reports": [
+  {
+   "date": "2026-12-04",
+   "label": "Friday, 4 December 2026",
+   "headline": "Nifty −0.08% to 25,648.50 Thursday after a 339-point swing; FII −₹1,096 cr, DII +₹18 cr; Brent $92.94; RBI decision today 10:00 IST",
+   "points": [
+    "Thu 3 Dec: Nifty −0.08% to 25,648.50, Sensex −0.31% to 83,367.37, Bank Nifty −0.80%; Nifty Healthcare +1.70%, PSU Bank −1.76%.",
+    "FII −₹1,096.08 cr, DII +₹18.03 cr in cash on 3 Dec (provisional); first FII net outflow since 29 Oct (Kotak Neo).",
+    "Brent −2.5% to $92.94, WTI −3.0% to $84.36 (3 Dec settlement). Rupee 92.97 per dollar, 2 paise weaker (PTI).",
+    "US Thursday: Dow −0.20%, S&P 500 +0.06%, Nasdaq +0.34%. Early Friday: Kospi +2.55%, Nikkei +0.72%.",
+    "Today: RBI policy decision at 10:00 IST (repo now 5.50%); US jobs report about 19:00 IST; Travelstack IPO opens."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-04.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-04_cover.jpg",
+   "pages": 18,
+   "size_kb": 861,
+   "data_as_of": "NSE feed 04-Dec-2026 07:23:05 IST",
+   "published_at": "2026-12-04T07:33:48+05:30"
+  },
   {
    "date": "2026-12-03",
    "label": "Thursday, 3 December 2026",
