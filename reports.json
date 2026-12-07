@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-04T07:33:48+05:30",
+ "updated_at": "2026-12-07T07:32:35+05:30",
  "reports": [
+  {
+   "date": "2026-12-07",
+   "label": "Monday, 7 December 2026",
+   "headline": "Nifty +0.20% to 25,698.90 Friday as RBI hiked repo 50 bp to 6%; FII −₹456 cr, DII +₹743 cr; Nasdaq −2.37%; Fed decides Wed",
+   "points": [
+    "Fri 4 Dec: Nifty +0.20% to 25,698.90, Sensex +0.52%, Bank Nifty +1.33%; IT and PSU Bank +1.94% each.",
+    "RBI raised repo 50 bp to 6.00%, more than the 25 bp many expected; stance 'calibrated tightening' (PTI; DSIJ).",
+    "FII −₹456.31 cr, DII +₹743.19 cr in cash on 4 Dec (provisional, CNBC-TV18). Rupee 93.00/$ (PTI).",
+    "US Friday: Nasdaq −2.37%, S&P 500 −1.47% as AI stocks fell; Brent −1.41% to $91.63.",
+    "This week: Nifty weekly expiry Tue 8 Dec; US Fed decision Wed 9 Dec; US CPI Thu 10 Dec."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-07.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-07_cover.jpg",
+   "pages": 18,
+   "size_kb": 850,
+   "data_as_of": "NSE feed 07-Dec-2026 07:20:26 IST",
+   "published_at": "2026-12-07T07:32:35+05:30"
+  },
   {
    "date": "2026-12-04",
    "label": "Friday, 4 December 2026",
