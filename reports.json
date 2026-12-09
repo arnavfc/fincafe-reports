@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-07T07:32:35+05:30",
+ "updated_at": "2026-12-09T07:32:56+05:30",
  "reports": [
+  {
+   "date": "2026-12-09",
+   "label": "Wednesday, 9 December 2026",
+   "headline": "Nifty +0.05% to 25,935.35 Tuesday after paring gains; FII −₹10,230 cr, DII +₹14,879 cr; GQG funds offload Adani Power shares; US Fed decides Wednesday",
+   "points": [
+    "Tue 8 Dec: Nifty +0.05% to 25,935.35, Sensex −0.08%, Bank Nifty −0.17%; Consumer Durables and Realty led.",
+    "FII −₹10,230.39 cr, DII +₹14,879.40 cr in cash on 8 Dec (provisional; JustTicks, Tapetide).",
+    "GQG funds sold about 56 crore Adani Power shares (₹10,153 cr) in NSE bulk deals; stock −5.47% (Meyka).",
+    "US Tuesday: S&P 500 +0.48%, Nasdaq +0.84%; Brent settled +0.96% at $90.75.",
+    "US Fed decides Wed 9 Dec (US time); a 25 bp hike is widely expected, per published reports."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-09.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-09_cover.jpg",
+   "pages": 18,
+   "size_kb": 845,
+   "data_as_of": "NSE feed 09-Dec-2026 07:20:54 IST",
+   "published_at": "2026-12-09T07:32:56+05:30"
+  },
   {
    "date": "2026-12-07",
    "label": "Monday, 7 December 2026",
