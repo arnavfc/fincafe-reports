@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-10T07:33:15+05:30",
+ "updated_at": "2026-12-14T07:34:52+05:30",
  "reports": [
+  {
+   "date": "2026-12-14",
+   "label": "Monday, 14 December 2026",
+   "headline": "Nifty +0.79% to 25,921.80 Friday as banks lead; US S&P 500 +0.28%, Nasdaq +1.09%; Brent near $85; Nikkei, Kospi higher early Monday",
+   "points": [
+    "Fri 11 Dec: Nifty +0.79% to 25,921.80, Sensex +0.91%, Bank Nifty +1.07%; Auto and Private Bank led, IT and Metal fell.",
+    "FII +₹4,985.56 cr, DII +₹3,944.39 cr in cash on 10 Dec (provisional; Tapetide, CompoundingAI). 11 Dec, single source: FII −₹444.45 cr, DII +₹1,272.32 cr.",
+    "US Friday: S&P 500 +0.28%, Nasdaq +1.09%, Dow −0.31%; S&P 500 −3.16% for the week (STL.News; AP).",
+    "Oil: Feb Brent settled $84.77 Friday and was $85.01 early Monday (Reuters). Rupee's last confirmed close: 92.73/$ on Thu 10 Dec.",
+    "Early Monday: Nikkei +2.0%, Kospi +1.9% (Reuters). ECB, BoJ and BoE decisions are expected this week."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-14.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-14_cover.jpg",
+   "pages": 18,
+   "size_kb": 844,
+   "data_as_of": "NSE feed 14-Dec-2026 07:23:03 IST",
+   "published_at": "2026-12-14T07:34:52+05:30"
+  },
   {
    "date": "2026-12-10",
    "label": "Thursday, 10 December 2026",
