@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-14T07:34:52+05:30",
+ "updated_at": "2026-12-15T07:34:32+05:30",
  "reports": [
+  {
+   "date": "2026-12-15",
+   "label": "Tuesday, 15 December 2026",
+   "headline": "Nifty flat at 25,931.50, PSU Banks −2.59%; November CPI 6.17%; S&P 500 −1.15%; Nifty weekly expiry today",
+   "points": [
+    "Mon 14 Dec: Nifty +0.04% to 25,931.50, Sensex flat, Bank Nifty −0.25%; PSU Bank index −2.59%.",
+    "November CPI inflation was 6.17% (October 6.09%), above the RBI's 6% limit; food 9.04% (PTI).",
+    "FII +₹1,741.99 cr, DII +₹812.33 cr in cash on 14 Dec (provisional). Rupee closed at 92.17 per dollar, up 34 paise (PTI).",
+    "US Monday: S&P 500 −1.15%, Nasdaq −1.18%, Dow −1.01% (AP). Early Tuesday: Nikkei −0.76%, Kospi −1.02% (JBizNews).",
+    "Nifty weekly options expire today. GIFT Nifty was 26,055.50 at 06:59 IST (Stockezee, single source; indicative)."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-15.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-15_cover.jpg",
+   "pages": 18,
+   "size_kb": 862,
+   "data_as_of": "NSE feed 15-Dec-2026 07:25:17 IST",
+   "published_at": "2026-12-15T07:34:32+05:30"
+  },
   {
    "date": "2026-12-14",
    "label": "Monday, 14 December 2026",
