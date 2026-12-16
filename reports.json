@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-15T07:34:32+05:30",
+ "updated_at": "2026-12-16T07:35:27+05:30",
  "reports": [
+  {
+   "date": "2026-12-16",
+   "label": "Wednesday, 16 December 2026",
+   "headline": "Nifty −0.12% at 25,900.60; Dow −1.62%, S&P 500 −1.30%; Nikkei and Kospi lower early; Brent $83.17; India–US deal not yet signed",
+   "points": [
+    "Tue 15 Dec: Nifty −0.12% to 25,900.60, Sensex −0.17%, Bank Nifty −0.48%; Pharma +1.22%, Oil & Gas −1.26%.",
+    "US Tuesday: Dow −1.62%, S&P 500 −1.30%, Nasdaq −0.87%. US core producer prices rose 0.4% in November (Company Chronicle).",
+    "Early Wednesday: Nikkei −1.55% at 06:26 IST (IBTimes); Kospi −2.42% at the open (MLQ, citing CNBC).",
+    "FII +₹1,068.20 cr, DII −₹2,475.95 cr in cash on 15 Dec (provisional). Rupee 92.00 per dollar, up 17 paise (PTI).",
+    "GIFT Nifty was 25,883.50 at 06:48 IST (BazaarWatch, single source; indicative), 17.10 points below Nifty's close."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-16.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-16_cover.jpg",
+   "pages": 18,
+   "size_kb": 873,
+   "data_as_of": "NSE feed 15-Dec-2026 16:08:12 IST",
+   "published_at": "2026-12-16T07:35:27+05:30"
+  },
   {
    "date": "2026-12-15",
    "label": "Tuesday, 15 December 2026",
