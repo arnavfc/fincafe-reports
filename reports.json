@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-16T07:35:27+05:30",
+ "updated_at": "2026-12-17T07:37:25+05:30",
  "reports": [
+  {
+   "date": "2026-12-17",
+   "label": "Thursday, 17 December 2026",
+   "headline": "Nifty −0.90% at 25,666.70; PSU Bank −3.75%, IT −2.71%; S&P 500 +1.17%, Nasdaq +1.48%; Brent $86.18; India–EU trade deal signed",
+   "points": [
+    "Wed 16 Dec: Nifty −0.90% to 25,666.70, Sensex −1.09%, Bank Nifty −1.30%; PSU Bank −3.75%, IT −2.71%, FMCG +0.28%.",
+    "US Wednesday: Dow +0.43%, S&P 500 +1.17%, Nasdaq +1.48%; chip stocks led after an Apple–Micron memory deal (Company Chronicle).",
+    "Brent settled at $86.18 (+3.62%) after tanker attacks and a surprise fall in US crude stocks (Reuters).",
+    "FII +₹1,984.41 cr, DII −₹426.36 cr in cash on 16 Dec (provisional). Rupee 92.11 per dollar, down 12 paise (PTI).",
+    "GIFT Nifty was 25,674.50 at 06:47 IST (BazaarWatch, single source; indicative), 7.80 points above Nifty's close."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-17.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-17_cover.jpg",
+   "pages": 18,
+   "size_kb": 861,
+   "data_as_of": "NSE feed 17-Dec-2026 07:24:30 IST",
+   "published_at": "2026-12-17T07:37:25+05:30"
+  },
   {
    "date": "2026-12-16",
    "label": "Wednesday, 16 December 2026",
