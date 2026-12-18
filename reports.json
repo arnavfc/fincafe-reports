@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-17T07:37:25+05:30",
+ "updated_at": "2026-12-18T07:37:01+05:30",
  "reports": [
+  {
+   "date": "2026-12-18",
+   "label": "Friday, 18 December 2026",
+   "headline": "Nifty −0.03% at 25,660.25; IT −2.10%, Pharma +1.37%; S&P 500 +3.19%, Nasdaq +4.14%; Brent $89.66 (+4.04%); BoJ decision due today",
+   "points": [
+    "Thu 17 Dec: Nifty −0.03% to 25,660.25, Sensex +0.06%, Bank Nifty +0.52%; IT −2.10%, Pharma +1.37%.",
+    "US Thursday: Dow +2.21%, S&P 500 +3.19%, Nasdaq +4.14%. Micron fell after its results (Korea JoongAng Daily).",
+    "Brent settled at $89.66 (+4.04%) after more tanker attacks in the Middle East (Nation Thailand, Rigzone).",
+    "FII +₹1,472.66 cr, DII +₹1,350.49 cr in cash on 17 Dec (provisional). Rupee 92.28, down 15 paise (PTI).",
+    "GIFT Nifty 25,766.50 at 06:37 IST (Quantsapp, single source; indicative). Bank of Japan decides on rates today."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-18.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-18_cover.jpg",
+   "pages": 18,
+   "size_kb": 869,
+   "data_as_of": "NSE feed 18-Dec-2026 07:22:24 IST",
+   "published_at": "2026-12-18T07:37:01+05:30"
+  },
   {
    "date": "2026-12-17",
    "label": "Thursday, 17 December 2026",
