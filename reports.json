@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-22T07:35:31+05:30",
+ "updated_at": "2026-12-23T07:33:09+05:30",
  "reports": [
+  {
+   "date": "2026-12-23",
+   "label": "Wednesday, 23 December 2026",
+   "headline": "Nifty −0.38% at 25,465.20; Nasdaq −1.08%; Brent $93.90 (+3.69%); rupee 92.79; FII −₹2,534 cr",
+   "points": [
+    "Tue 22 Dec: Nifty −0.38% to 25,465.20, Sensex −0.54%, Bank Nifty −0.27%; NSE decliners 2,632, advancers 1,032.",
+    "US Tuesday: S&P 500 −0.42%, Nasdaq −1.08% after Congress passed a bill tightening AI-chip exports to China (Eurasia Business News).",
+    "Brent settled at $93.90 (+$3.34) on reported tanker attacks. Rupee 92.79 per dollar, down 39 paise (PTI).",
+    "FII −₹2,534.31 cr, DII +₹3,331.44 cr in cash on 22 Dec (provisional).",
+    "GIFT Nifty 25,513.50 at 06:39 IST (Quantsapp, single source; indicative). US PCE data at 19:00 IST; NSE shut Fri 25 Dec."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-23.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-23_cover.jpg",
+   "pages": 18,
+   "size_kb": 867,
+   "data_as_of": "NSE feed 23-Dec-2026 07:23:19 IST",
+   "published_at": "2026-12-23T07:33:09+05:30"
+  },
   {
    "date": "2026-12-22",
    "label": "Tuesday, 22 December 2026",
