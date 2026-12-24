@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-23T07:33:09+05:30",
+ "updated_at": "2026-12-24T07:35:16+05:30",
  "reports": [
+  {
+   "date": "2026-12-24",
+   "label": "Thursday, 24 December 2026",
+   "headline": "Nifty +0.24% at 25,526.00; Nasdaq +1.14%; Brent $90.65 (−3.5%); rupee 92.83; FII +₹14.33 cr",
+   "points": [
+    "Wed 23 Dec: Nifty +0.24% to 25,526.00, Sensex +0.16%, Bank Nifty +0.40%; NSE advancers 1,968, decliners 1,662 (DSIJ).",
+    "US Wednesday: Nasdaq +1.14%, S&P 500 +0.82%, Dow +0.65% as chip stocks rebounded (AP); US November PCE inflation 3.8% a year (Eurasia Business News).",
+    "Brent settled at $90.65 (−$3.25) after Trump said there was no near-term plan to strike Iran (Bloomberg). Rupee 92.83 per dollar, down 1 paisa (PTI).",
+    "FII +₹14.33 cr, DII +₹160.50 cr in cash on 23 Dec (provisional).",
+    "GIFT Nifty 25,485.50 at 07:00 IST (NiftyTrader, single source; indicative). US markets close early today; NSE shut Fri 25 Dec."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-24.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-24_cover.jpg",
+   "pages": 18,
+   "size_kb": 861,
+   "data_as_of": "NSE feed 24-Dec-2026 07:23:53 IST",
+   "published_at": "2026-12-24T07:35:16+05:30"
+  },
   {
    "date": "2026-12-23",
    "label": "Wednesday, 23 December 2026",
