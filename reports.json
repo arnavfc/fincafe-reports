@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-24T07:35:16+05:30",
+ "updated_at": "2026-12-29T07:37:15+05:30",
  "reports": [
+  {
+   "date": "2026-12-29",
+   "label": "Tuesday, 29 December 2026",
+   "headline": "Nifty +0.44% at 25,390.65; Nasdaq −0.38%; Brent $90.15 (−0.7%); rupee 93.51; FII +₹1,297.94 cr",
+   "points": [
+    "Mon 28 Dec: Nifty +0.44% to 25,390.65, Sensex +0.41%, Bank Nifty +0.66%; NSE decliners 2,256 vs advancers 1,404 (DSIJ).",
+    "US Monday: Nasdaq −0.38%, S&P 500 −0.16%, Dow −0.11%; Big Tech weighed after US strikes on Cuba (AP).",
+    "Brent $90.15 (−0.7%), WTI $79.89 (−1.3%) on a stronger dollar (Bloomberg). Rupee 93.51, down 50 paise (provisional).",
+    "FII +₹1,297.94 cr, DII −₹441.85 cr in cash on 28 Dec (provisional).",
+    "GIFT Nifty 25,444.5 at 02:44 IST (single source, indicative). Nifty and Bank Nifty December monthly expiry today."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-29.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-29_cover.jpg",
+   "pages": 18,
+   "size_kb": 860,
+   "data_as_of": "NSE feed 29-Dec-2026 07:24:32 IST",
+   "published_at": "2026-12-29T07:37:15+05:30"
+  },
   {
    "date": "2026-12-24",
    "label": "Thursday, 24 December 2026",
