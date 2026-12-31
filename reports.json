@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-29T07:37:15+05:30",
+ "updated_at": "2026-12-31T07:37:21+05:30",
  "reports": [
+  {
+   "date": "2026-12-31",
+   "label": "Thursday, 31 December 2026",
+   "headline": "Nifty −0.78% at 25,078.65; Dow −0.98%; Brent $87.03 (−2.6%); rupee 93.68; FII −₹369.08 cr",
+   "points": [
+    "Wed 30 Dec: Nifty −0.78% to 25,078.65, Sensex −0.77% to 81,546.42, Bank Nifty −0.31%; NSE decliners 2,779 vs advancers 899 (DSIJ, Angel One).",
+    "US Wednesday: Dow −0.98%, S&P 500 −0.84%, Nasdaq −0.83%, a third straight fall; Fed minutes showed almost all officials expect further rate increases (AP, Yahoo Finance).",
+    "Brent $87.03 (−2.62%), WTI $76.36 (−3.26%) after US crude stocks rose 5 million barrels (Reuters via The Nation). Rupee 93.68, down 5 paise (provisional).",
+    "FII −₹369.08 cr, DII +₹2,479.38 cr in cash on 30 Dec (provisional).",
+    "GIFT Nifty 25,237.5 at 02:30 IST (single source, indicative). Japan and South Korea are shut today; US markets are closed Fri 1 Jan."
+   ],
+   "pdf": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-31.pdf",
+   "cover": "reports/2026/12/FinCafe_PreMarket_Report_2026-12-31_cover.jpg",
+   "pages": 18,
+   "size_kb": 845,
+   "data_as_of": "NSE feed 31-Dec-2026 07:28:07 IST",
+   "published_at": "2026-12-31T07:37:21+05:30"
+  },
   {
    "date": "2026-12-29",
    "label": "Tuesday, 29 December 2026",
