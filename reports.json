@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-31T07:37:21+05:30",
+ "updated_at": "2027-01-01T07:35:41+05:30",
  "reports": [
+  {
+   "date": "2027-01-01",
+   "label": "Friday, 1 January 2027",
+   "headline": "Nifty +0.92% at 25,309.90; Brent $90.33 (+7.1%); Dow −0.90%; rupee 93.46; FII +₹1,492.62 cr",
+   "points": [
+    "Thu 31 Dec: Nifty +0.92% to 25,309.90, Sensex +0.86%; metals led after a US 15% refined-copper tariff from 1 Jan (Angel One).",
+    "US Thursday: Dow −0.90%, S&P 500 −0.88%, Nasdaq −0.93% as oil jumped (Reuters via ET; Invezz).",
+    "Brent $90.33 (+7.13%), WTI $80.87 (+5.91%) on reports of possible new US strikes on Iran; no decision announced.",
+    "FII +₹1,492.62 cr, DII +₹1,282.50 cr on 31 Dec; rupee 93.46, up 22 paise (provisional).",
+    "GIFT Nifty 25,205.5 at 03:01 IST (single source, indicative). US markets shut today."
+   ],
+   "pdf": "reports/2027/01/FinCafe_PreMarket_Report_2027-01-01.pdf",
+   "cover": "reports/2027/01/FinCafe_PreMarket_Report_2027-01-01_cover.jpg",
+   "pages": 18,
+   "size_kb": 846,
+   "data_as_of": "NSE feed 01-Jan-2027 07:26:29 IST",
+   "published_at": "2027-01-01T07:35:41+05:30"
+  },
   {
    "date": "2026-12-31",
    "label": "Thursday, 31 December 2026",
